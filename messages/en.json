@@ -62,5 +62,99 @@
       "success": "Email sent successfully!",
       "error": "Error sending the email."
     }
+  },
+  "OldVersion": {
+    "backToNew": "← See the new version"
+  },
+  "Home": {
+    "meta": {
+      "title": "José Maurício | Front-end developer",
+      "description": "Portfolio of José Maurício Ferreira, a front-end developer working with React, Next.js and TypeScript."
+    },
+    "nav": {
+      "label": "Main",
+      "experience": "Experience",
+      "work": "Work",
+      "stack": "Stack",
+      "oldVersion": "Old version",
+      "resume": "Résumé ↗",
+      "language": "Language"
+    },
+    "hero": {
+      "badge": "Front-end developer · Radek Systems",
+      "title": "Interfaces <accent>designed</accent> to last.",
+      "intro": "I'm José Maurício, a front-end developer with 4+ years of experience in React, Next.js and TypeScript. Currently at Radek Systems, building modules for the Defense IA security platform.",
+      "ctaWork": "See my work",
+      "ctaContact": "Contact",
+      "photoAlt": "Portrait of José Maurício",
+      "statYears": "years building interfaces",
+      "statSpeed": "faster new-feature delivery"
+    },
+    "experience": {
+      "title": "Experience",
+      "subtitle": "from junior to critical modules",
+      "jobs": [
+        {
+          "tag": "current",
+          "period": "Aug 2023 — present",
+          "role": "Front-End Developer",
+          "place": "Radek Systems · Curitiba, Brazil",
+          "description": "Scalable web applications built as standalone modules of the Defense IA platform. Component architecture, complex state and REST integration, alongside design and back-end teams."
+        },
+        {
+          "tag": "2 yrs 5 mos",
+          "period": "Mar 2021 — Aug 2023",
+          "role": "Full Stack Developer",
+          "place": "Obuc · Uberlândia, Brazil",
+          "description": "From junior front-end to full stack: React interfaces, API integration, databases and third-party services across the whole lifecycle."
+        },
+        {
+          "tag": "education",
+          "period": "2013 — 2020",
+          "role": "Civil Engineering, bachelor's and master's",
+          "place": "UENF · Campos dos Goytacazes, Brazil",
+          "description": "Bachelor of Civil Engineering (2017) and Master of Engineering (2020). Sandwich exchange at the Budapest University of Technology and Economics, 2013–14."
+        }
+      ]
+    },
+    "work": {
+      "title": "Work",
+      "subtitle": "what actually shipped",
+      "featured": {
+        "eyebrow": "Radek Systems · Defense IA",
+        "title": "Access Control Module",
+        "description": "Server state with React Query (optimized caching and fetching against a Node.js API) and reusable components with type-safe styling in Vanilla Extract.",
+        "statLabel": "faster to ship new features, with visual consistency."
+      },
+      "projects": [
+        {
+          "eyebrow": "Radek Systems · real time",
+          "title": "Alarm Systems Dashboard",
+          "description": "Events displayed with minimal latency from a high-frequency Go API. Zustand for client state, API contracts with the back-end team and CI/CD on GitLab."
+        },
+        {
+          "eyebrow": "Personal project · 2025",
+          "title": "QR Code Creator",
+          "description": "Web app to create and customize QR codes in different styles. Intuitive, responsive interface built with React, Next.js, TypeScript and Tailwind."
+        },
+        {
+          "eyebrow": "Personal project · 2023",
+          "title": "Video Metadata Cleaner",
+          "description": "Desktop app that strips video metadata with FFmpeg, with drag-and-drop. React and TypeScript."
+        }
+      ]
+    },
+    "stack": {
+      "title": "Stack"
+    },
+    "contact": {
+      "title": "Contact",
+      "subtitle": "email, social and résumé",
+      "resume": "Résumé (PDF) ↗"
+    },
+    "footer": {
+      "oldVersion": "See the old version of the portfolio",
+      "location": "Rio de Janeiro, RJ — Brazil"
+    }
   }
 }

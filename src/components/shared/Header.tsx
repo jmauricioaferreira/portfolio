@@ -48,23 +48,23 @@ export const Header = () => {
         {router && (
           <>
             <Link
-              href={`/pt${hash}`}
+              href={`/versao-antiga/pt${hash}`}
               className="hover:brightness-90"
               scroll={false}
               replace
             >
               <Text className="text-custom-18">
-                {router.includes("pt") ? <Highlighted>PT</Highlighted> : "PT"}
+                {router.endsWith("/pt") ? <Highlighted>PT</Highlighted> : "PT"}
               </Text>
             </Link>
             <Link
-              href={`/en${hash}`}
+              href={`/versao-antiga/en${hash}`}
               className="hover:brightness-90"
               scroll={false}
               replace
             >
               <Text className="text-custom-18">
-                {router.includes("en") ? <Highlighted>EN</Highlighted> : "EN"}
+                {router.endsWith("/en") ? <Highlighted>EN</Highlighted> : "EN"}
               </Text>{" "}
             </Link>
           </>

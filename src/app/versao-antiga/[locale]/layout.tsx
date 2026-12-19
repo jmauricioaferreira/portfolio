@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
-import { NextIntlClientProvider } from "next-intl";
+import { NextIntlClientProvider, hasLocale } from "next-intl";
+import { notFound } from "next/navigation";
 import localFont from "next/font/local";
 
 import classNames from "classnames";
 import { Quicksand } from "next/font/google";
-import { getMessages } from "next-intl/server";
+import { getMessages, setRequestLocale } from "next-intl/server";
+import { routing } from "../../../i18n/routing";
 import { Analytics } from "@vercel/analytics/next";
 
 import "./globals.css";
@@ -15,7 +17,7 @@ const quicksand = Quicksand({
   variable: "--font-quicksand",
 });
 const myFont = localFont({
-  src: "../../../public/fonts/porshaRichela.ttf",
+  src: "../../../../public/fonts/porshaRichela.ttf",
   variable: "--font-porsha",
 });
 
@@ -25,11 +27,15 @@ export const metadata: Metadata = {
 
 export default async function LocaleLayout({
   children,
-  params: { locale },
+  params,
 }: Readonly<{
   children: React.ReactNode;
-  params: { locale: string };
+  params: Promise<{ locale: string }>;
 }>) {
+  const { locale } = await params;
+  if (!hasLocale(routing.locales, locale)) notFound();
+
+  setRequestLocale(locale);
   const messages = await getMessages();
 
   return (

@@ -5,8 +5,18 @@ import { MyWorkSection } from "@components/sections/MyWorkSection";
 import SectionsObserver from "@components/sections/SectionsObserver";
 import { Divider } from "@components/shared/Divider";
 import { Header } from "@components/shared/Header";
+import { getTranslations, setRequestLocale } from "next-intl/server";
+import Link from "next/link";
 
-export default function Home() {
+export default async function Home({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+  const t = await getTranslations("OldVersion");
+
   return (
     <>
       <SectionsObserver />
@@ -22,6 +32,12 @@ export default function Home() {
         </div>
         <ContactSection />
       </main>
+      <Link
+        href={locale === "en" ? "/en" : "/"}
+        className="fixed bottom-8 right-8 z-50 rounded-full bg-title-gradient-start px-6 py-3 font-quicksand text-custom-14 font-semibold text-gradient-start shadow-lg custom-hover-effect"
+      >
+        {t("backToNew")}
+      </Link>
     </>
   );
 }

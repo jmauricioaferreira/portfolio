@@ -16,10 +16,31 @@ const config: Config = {
         "gradient-end": "#084957",
         "primary-green": "#55a5b6",
         "border-green": "#3CB490",
+        // Portfolio v2 (home)
+        cream: "#FBF6EC",
+        ink: "#1B1A2E",
+        rust: "#C2410C",
+        sun: "#FFD84D",
+        butter: "#FFE9A0",
+        mint: "#CFF0DD",
+        aqua: "#A6E3D7",
+        periwinkle: "#B9C9FF",
       },
       fontFamily: {
         quicksand: ["var(--font-quicksand)"],
         porsha: ["var(--font-porsha)"],
+        grotesk: ["var(--font-grotesk)", "system-ui", "sans-serif"],
+        instrument: ["var(--font-instrument)", "serif"],
+        dmmono: ["var(--font-dmmono)", "monospace"],
+      },
+      keyframes: {
+        float: {
+          "0%, 100%": { transform: "rotate(-4deg) translateY(0)" },
+          "50%": { transform: "rotate(-4deg) translateY(-8px)" },
+        },
+      },
+      animation: {
+        float: "float 5s ease-in-out infinite",
       },
       backgroundImage: {
         "gradient-to-r": "linear-gradient(to bottom, #5cff78 5%, #33889a 100%)",
