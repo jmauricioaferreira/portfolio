@@ -68,5 +68,99 @@
       "success": "E-mail enviado com sucesso!",
       "error": "Erro ao enviar o e-mail."
     }
+  },
+  "OldVersion": {
+    "backToNew": "← Ver versão nova"
+  },
+  "Home": {
+    "meta": {
+      "title": "José Maurício | Front-end developer",
+      "description": "Portfolio de José Maurício Ferreira, desenvolvedor front-end com React, Next.js e TypeScript."
+    },
+    "nav": {
+      "label": "Principal",
+      "experience": "Experiência",
+      "work": "Entregas",
+      "stack": "Stack",
+      "oldVersion": "Versão antiga",
+      "resume": "Currículo ↗",
+      "language": "Idioma"
+    },
+    "hero": {
+      "badge": "Front-end developer · Radek Systems",
+      "title": "Interfaces <accent>pensadas</accent> para durar.",
+      "intro": "Sou José Maurício, desenvolvedor front-end com 4+ anos em React, Next.js e TypeScript. Hoje na Radek Systems, construindo módulos da plataforma de segurança Defense IA.",
+      "ctaWork": "Ver entregas",
+      "ctaContact": "Contato",
+      "photoAlt": "Retrato de José Maurício",
+      "statYears": "anos construindo interfaces",
+      "statSpeed": "mais rápido em novas features"
+    },
+    "experience": {
+      "title": "Experiência",
+      "subtitle": "de júnior a módulos críticos",
+      "jobs": [
+        {
+          "tag": "atual",
+          "period": "Ago 2023 — hoje",
+          "role": "Front-End Developer",
+          "place": "Radek Systems · Curitiba, PR",
+          "description": "Aplicações web escaláveis como módulos independentes da plataforma Defense IA. Arquitetura de componentes, estado complexo e integração REST, junto a design e back-end."
+        },
+        {
+          "tag": "2 anos 5 meses",
+          "period": "Mar 2021 — Ago 2023",
+          "role": "Full Stack Developer",
+          "place": "Obuc · Uberlândia, MG",
+          "description": "De front-end júnior a full stack: interfaces em React, integração de APIs, bancos de dados e serviços de terceiros em todo o ciclo."
+        },
+        {
+          "tag": "formação",
+          "period": "2013 — 2020",
+          "role": "Engenharia Civil, bacharelado e mestrado",
+          "place": "UENF · Campos dos Goytacazes, RJ",
+          "description": "Bacharelado em Engenharia Civil (2017) e mestrado em Engenharia (2020). Intercâmbio sanduíche na Budapest University of Technology and Economics, 2013–14."
+        }
+      ]
+    },
+    "work": {
+      "title": "Entregas",
+      "subtitle": "o que saiu do papel",
+      "featured": {
+        "eyebrow": "Radek Systems · Defense IA",
+        "title": "Módulo de Controle de Acesso",
+        "description": "Estado de servidor com React Query (cache e fetching otimizados contra API Node.js) e componentes reutilizáveis com estilo type-safe em Vanilla Extract.",
+        "statLabel": "mais rápido para entregar novas features, com consistência visual."
+      },
+      "projects": [
+        {
+          "eyebrow": "Radek Systems · tempo real",
+          "title": "Dashboard de Sistemas de Alarme",
+          "description": "Eventos exibidos com latência mínima a partir de uma API de alta frequência em Go. Zustand no estado de cliente, contratos de API com o time de back-end e CI/CD no GitLab."
+        },
+        {
+          "eyebrow": "Projeto próprio · 2025",
+          "title": "QR Code Creator",
+          "description": "Aplicação web para criar e personalizar QR codes com diferentes estilos. Interface intuitiva e responsiva em React, Next.js, TypeScript e Tailwind."
+        },
+        {
+          "eyebrow": "Projeto próprio · 2023",
+          "title": "Video Metadata Cleaner",
+          "description": "App desktop que limpa metadados de vídeo com FFmpeg, com drag-and-drop. React e TypeScript."
+        }
+      ]
+    },
+    "stack": {
+      "title": "Stack"
+    },
+    "contact": {
+      "title": "Contato",
+      "subtitle": "e-mail, redes e currículo",
+      "resume": "Currículo em PDF ↗"
+    },
+    "footer": {
+      "oldVersion": "Ver a versão antiga do portfolio",
+      "location": "Itaperuna, RJ — Brasil"
+    }
   }
 }
