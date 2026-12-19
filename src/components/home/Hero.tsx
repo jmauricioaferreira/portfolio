@@ -1,12 +1,12 @@
-import Image from "next/image";
-import { useTranslations } from "next-intl";
 import portrait from "@public/jmaf.png";
+import { useTranslations } from "next-intl";
+import Image from "next/image";
 
 export const Hero = () => {
   const t = useTranslations("Home.hero");
 
   const stats = [
-    { value: "4+", label: t("statYears"), bg: "bg-sun" },
+    { value: "5+", label: t("statYears"), bg: "bg-sun" },
     { value: "35%", label: t("statSpeed"), bg: "bg-aqua" },
   ];
 
